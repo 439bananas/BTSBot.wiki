@@ -5,6 +5,7 @@ This is the documentation for BTS Bot. This wiki documents everything ranging fr
 Of course, any wiki needs to have boundaries. As a result, it is advised that you abide by them to avoid penalisation or deletion of your content.
 * Try to limit profanity; this is a professional project
 * Don't mislead users
+* Keep content related to BTS Bot itself
 * Be respectful to other contributors and others
 * Don't vandalise the wiki
 * Upcoming features that have not been pushed to the <code>master</code> branch should '''not''' be documented
