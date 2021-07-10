@@ -1,0 +1,2 @@
+== Welcome to the BTS Bot documentation! ==
+This is the documentation for BTS Bot. This wiki documents everything ranging from basic setup to hosting your own instance. Want to contribute? 
