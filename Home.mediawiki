@@ -1,2 +1,6 @@
 == Welcome to the BTS Bot documentation! ==
-This is the documentation for BTS Bot. This wiki documents everything ranging from basic setup to hosting your own instance. Want to contribute? 
+This is the documentation for BTS Bot. This wiki documents everything ranging from basic setup to hosting your own instance. Want to contribute? Click on the edit button to edit a page!
+
+== Guidelines ==
+Of course, any wiki needs to have boundaries. As a result, it is advised that you abide by them to avoid penalisation or deletion of your content.
+* Try to limit profanity; we are 
