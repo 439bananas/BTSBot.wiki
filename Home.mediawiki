@@ -3,4 +3,14 @@ This is the documentation for BTS Bot. This wiki documents everything ranging fr
 
 == Guidelines ==
 Of course, any wiki needs to have boundaries. As a result, it is advised that you abide by them to avoid penalisation or deletion of your content.
-* Try to limit profanity; we are 
+* Try to limit profanity; this is a professional project
+* Don't mislead users
+* Be respectful to other contributors and others
+* Don't vandalise the wiki
+* Upcoming features that have not been pushed to the <code>master</code> branch should '''not''' be documented
+* Avoid first and second person; one should use third person wherever possible
+* Of course, you may edit constructively to your liking! If something on the master branch has not been documented, feel free to document it!
+* Use your common sense. Not all of these guidelines are listed; if there's something that you don't think would be respected by morals, don't do it.
+
+== Finally ==
+Much like Bot Testing Server itself, have fun and enjoy your stay!
