@@ -1,1 +1,1 @@
-[https://btsbot.439bananas.com Official dashboard] | [[..|GitHub repository]] | [https://discord.gg/ahyzfEv Discord server] | [[.|Main Page]]
+<center>[[.|<span style="color:f0600f">Main Page</span>]] | [https://btsbot.439bananas.com <span style="color:f0600f">Official dashboard</span>] | [[..|<span style="color:f0600f">GitHub repository</span>]] | [https://discord.gg/ahyzfEv <span style="color:f0600f">Discord server</span>] | [[../discussions|GitHub Discussions]]</center>
