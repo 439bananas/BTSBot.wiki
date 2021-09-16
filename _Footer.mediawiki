@@ -1,3 +1,0 @@
-<center>[https://btsbot.439bananas.com <span style="color:f0600f">Official dashboard</span>] | [[..|<span style="color:f0600f">GitHub repository</span>]] | [https://discord.gg/ahyzfEv <span style="color:f0600f">Discord server</span>] | [[../discussions|GitHub Discussions]]</center><br/>
-
-Bot Testing Server and BTS Bot are both projects developed and maintained by [https://439bananas.com 439bananas]
